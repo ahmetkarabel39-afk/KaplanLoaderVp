@@ -1,0 +1,221 @@
+{
+  "users": [
+    {
+      "id": "quartz-founder-id",
+      "username": "Quartz",
+      "role": "founder",
+      "displayName": "Quartz (Kurucu)",
+      "maxDays": 3650,
+      "maxKeys": 10000,
+      "passwordHash": "$2a$10$9akU/11a/G6FWcFIrFaZD.2t3bjovlpihdgboeqnZFWX8G8gDKbnO"
+    },
+    {
+      "id": "cardcins-founder-id",
+      "username": "Cardcins",
+      "role": "founder",
+      "displayName": "Cardcins (Kurucu)",
+      "maxDays": 3650,
+      "maxKeys": 10000,
+      "passwordHash": "$2a$10$CcpvOA/2teRSECQOpk.pduI94gxYYsQOHf9ZKJ70zMRiJzocm7URO"
+    },
+    {
+      "id": "axentra-founder-id",
+      "username": "Axentra",
+      "role": "founder",
+      "displayName": "Axentra (Kurucu)",
+      "maxDays": 3650,
+      "maxKeys": 10000,
+      "passwordHash": "$2a$10$FfiB87h/X1piApXbc/KRs.if2tSh2IJh.ETNxrL5gqoM5sJ6dOJpO"
+    },
+    {
+      "id": "71fbb8b1-9f7c-45a0-8805-c6568d541eae",
+      "username": "QA",
+      "passwordHash": "$2a$10$oNaTmj2jdf8XoFkzLgX2vOI0/QfApp/dGh0o2PF.3q1YBCIF.mzx2",
+      "role": "admin",
+      "displayName": "QA (Admin)",
+      "maxDays": 2,
+      "maxKeys": 2,
+      "accountExpiresAt": 1771516742122,
+      "canRevoke": true
+    }
+  ],
+  "keys": [],
+  "logs": [
+    {
+      "id": "b8bc65e6-07cb-49ce-be94-8ae6c8f4c182",
+      "timestamp": 1771346879016,
+      "username": "Quartz",
+      "action": "LOGIN",
+      "details": "Kullanıcı giriş yaptı"
+    },
+    {
+      "id": "4cf00308-ade4-4809-8a00-aee5bc6d3fb2",
+      "timestamp": 1771346418252,
+      "username": "Cardcins",
+      "action": "LOGIN",
+      "details": "Kullanıcı giriş yaptı"
+    },
+    {
+      "id": "350e679b-c247-4ee6-8bf3-2af0f22f5a23",
+      "timestamp": 1771346279149,
+      "username": "Axentra",
+      "action": "LOGIN",
+      "details": "Kullanıcı giriş yaptı"
+    },
+    {
+      "id": "95ceabc3-e5ba-4f04-92c0-7aea72d957b0",
+      "timestamp": 1771346242162,
+      "username": "Quartz",
+      "action": "LOGIN",
+      "details": "Kullanıcı giriş yaptı"
+    },
+    {
+      "id": "e59c3370-f47d-4973-811b-435abce7297d",
+      "timestamp": 1771344115423,
+      "username": "Quartz",
+      "action": "LOGIN",
+      "details": "Kullanıcı giriş yaptı"
+    },
+    {
+      "id": "394504f6-453e-4bb2-8e66-8d97df6ea286",
+      "timestamp": 1771343973490,
+      "username": "Quartz",
+      "action": "LOGIN",
+      "details": "Kullanıcı giriş yaptı"
+    },
+    {
+      "id": "aeb163b0-7f99-456c-9c2a-c5da3e598a89",
+      "timestamp": 1771343942122,
+      "username": "Quartz",
+      "action": "CREATE_USER",
+      "details": "Yeni kullanıcı oluşturuldu: QA (admin)"
+    },
+    {
+      "id": "8def9a42-1dd1-4109-8c29-8edde102db65",
+      "timestamp": 1771343756518,
+      "username": "Quartz",
+      "action": "REVOKE_KEY",
+      "details": "Key silindi/iptal edildi"
+    },
+    {
+      "id": "47cefcef-8aef-457c-bba1-e3fc1930cd62",
+      "timestamp": 1771343745819,
+      "username": "Quartz",
+      "action": "LOGIN",
+      "details": "Kullanıcı giriş yaptı"
+    },
+    {
+      "id": "517cec6a-b6e3-4ee2-8ddc-fb7fc134ebf2",
+      "timestamp": 1771343298599,
+      "username": "Quartz",
+      "action": "RESET_PASS",
+      "details": "Axentra şifresi sıfırlandı"
+    },
+    {
+      "id": "a13f9eb9-7e83-4dd3-ae7b-dc005db481e8",
+      "timestamp": 1771343294294,
+      "username": "Quartz",
+      "action": "RESET_PASS",
+      "details": "Cardcins şifresi sıfırlandı"
+    },
+    {
+      "id": "2cff8c85-5396-4865-81e8-d553a87836fd",
+      "timestamp": 1771343287005,
+      "username": "Quartz",
+      "action": "DELETE_USER",
+      "details": "Kullanıcı silindi: WE"
+    },
+    {
+      "id": "8df96381-2b1f-4a65-8c19-dee0d9c3ded1",
+      "timestamp": 1771343282073,
+      "username": "Quartz",
+      "action": "DELETE_USER",
+      "details": "Kullanıcı silindi: TEST"
+    },
+    {
+      "id": "aaaaab7b-7625-494b-941a-a24ab029c705",
+      "timestamp": 1771343252749,
+      "username": "Quartz",
+      "action": "LOGIN",
+      "details": "Kullanıcı giriş yaptı"
+    },
+    {
+      "id": "c0a4c4b6-50a7-4a01-9488-99fb5f59b5e1",
+      "timestamp": 1771343227313,
+      "username": "WE",
+      "action": "GENERATE_KEY",
+      "details": "1 adet 1 günlük key oluşturuldu (ANDROID)"
+    },
+    {
+      "id": "408ec56b-0d80-43fd-a700-9d5cbb845edc",
+      "timestamp": 1771343222791,
+      "username": "WE",
+      "action": "LOGIN",
+      "details": "Kullanıcı giriş yaptı"
+    },
+    {
+      "id": "35fb4d07-49ef-41f9-a9a1-efd80a02820e",
+      "timestamp": 1771343213652,
+      "username": "Quartz",
+      "action": "CREATE_USER",
+      "details": "Yeni kullanıcı oluşturuldu: WE (manager)"
+    },
+    {
+      "id": "acc32de1-fdda-471b-a65b-830a9c73010b",
+      "timestamp": 1771343174851,
+      "username": "Quartz",
+      "action": "LOGIN",
+      "details": "Kullanıcı giriş yaptı"
+    },
+    {
+      "id": "c4c9b1d8-df14-411d-a2a1-19c0ddcc01f5",
+      "timestamp": 1771342957751,
+      "username": "TEST",
+      "action": "REVOKE_KEY",
+      "details": "Key silindi/iptal edildi"
+    },
+    {
+      "id": "8647acb4-29bf-4382-8194-1f5c7dbd15b5",
+      "timestamp": 1771342947111,
+      "username": "TEST",
+      "action": "GENERATE_KEY",
+      "details": "1 adet 1 günlük key oluşturuldu (ANDROID)"
+    },
+    {
+      "id": "53ff865c-d9c9-4ea7-a551-9eee9d8088fd",
+      "timestamp": 1771342838202,
+      "username": "TEST",
+      "action": "LOGIN",
+      "details": "Kullanıcı giriş yaptı"
+    },
+    {
+      "id": "3df51d1a-03ba-4c28-ae4f-3ba94f78c985",
+      "timestamp": 1771342826398,
+      "username": "Quartz",
+      "action": "CREATE_USER",
+      "details": "Yeni kullanıcı oluşturuldu: TEST (manager)"
+    },
+    {
+      "id": "277360ac-0443-4d5a-be05-05164e45da40",
+      "timestamp": 1771342687296,
+      "username": "Quartz",
+      "action": "STATUS_CHANGE",
+      "details": "Hile durumu değiştirildi: UPDATE"
+    },
+    {
+      "id": "e4e083e0-35fc-4e8b-8f26-6345508d24ca",
+      "timestamp": 1771342515256,
+      "username": "Quartz",
+      "action": "LOGIN",
+      "details": "Kullanıcı giriş yaptı"
+    }
+  ],
+  "config": {
+    "maxDays": 30,
+    "cheatStatus": "UPDATE",
+    "announcement": "HAYIRLI OLSUNNNNNNNNNNNNNNNNNNNNNNN",
+    "maintenance": false,
+    "maxKeyCount": 100
+  },
+  "securityAlerts": []
+}
